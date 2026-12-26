@@ -1,0 +1,6 @@
+{
+  "name": "BijliSahulat AI",
+  "description": "Understand your electricity bill, monitor household consumption, and make smarter energy decisions for Pakistani homes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
